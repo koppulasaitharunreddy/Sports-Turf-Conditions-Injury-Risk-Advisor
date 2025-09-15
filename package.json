@@ -1,0 +1,20 @@
+{
+  "name": "sports-turf-advisor-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7",
+    "mongodb": "^6.9.0",
+    "dotenv": "^16.4.5",
+    "@tensorflow/tfjs": "^4.20.0"
+  }
+}
+
+
